@@ -1,0 +1,1 @@
+директория датасета MOON_SEGMENTATION_BINARY
